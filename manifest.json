@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Hindi Meaning",
+  "version": "1.0",
+  "description": "Shows Hindi meaning of selected English words.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
